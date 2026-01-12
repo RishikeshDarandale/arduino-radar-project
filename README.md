@@ -60,6 +60,12 @@ Change permission using GUI.
 
 - Double click on this file to launch the IDE.
 
+### Install the processing IDE
+
+Intsall the processing IDE from the uBuntu App Center
+
+![Install Processing IDE](/images/processing-install.png)
+
 ### clone this github repository
 
 ```bash
